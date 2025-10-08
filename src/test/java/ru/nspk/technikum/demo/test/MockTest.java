@@ -17,7 +17,7 @@ import static com.github.tomakehurst.wiremock.client.WireMock.aResponse;
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.*;
 
-@com.github.tomakehurst.wiremock.junit5.WireMockTest
+@com.github.tomakehurst.wiremock.junit5.WireMockTest(httpPort = 8080)
 public class MockTest {
     // Заглушка
     WireMock wireMock = new WireMock("http", "localhost", 8080);
